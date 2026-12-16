@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Savan Chrome Plugin",
+    "version": "1.0",
+    "description": "Nice to meet You...!!",
+    "content_scripts": [
+      {
+        "matches": ["https://*/*"],
+        "js": ["scripts/logic.js"]
+      }
+    ]
+  }
+  
